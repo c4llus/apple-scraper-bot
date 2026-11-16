@@ -6,15 +6,15 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-duo/iphone-duo-colors.png",
         "url_specs": "https://support.apple.com/148588",
         "colores": [
-            "Cielo nocturno",
             "Blanco estelar",
+            "Cielo nocturno",
             "Titanio"
         ],
         "capacidades": [
+            "2 TB",
             "512 GB",
             "256 GB",
-            "1 TB",
-            "2 TB"
+            "1 TB"
         ],
         "modelos": {
             "A3447": "Estados unidos, puerto rico",
@@ -30,17 +30,17 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-18-pro-max-colors.png",
         "url_specs": "https://support.apple.com/148591",
         "colores": [
-            "Plata",
-            "Negro",
             "Azul glacial",
-            "Aluminio",
-            "Burdeos"
+            "Burdeos",
+            "Negro",
+            "Plata",
+            "Aluminio"
         ],
         "capacidades": [
+            "2 TB",
             "512 GB",
             "256 GB",
-            "1 TB",
-            "2 TB"
+            "1 TB"
         ],
         "modelos": {
             "A3473": "Ee. uu., puerto rico, a3716, arabia saudí, baréin, canadá, catar, eau, guam, islas vírgenes de ee. uu., japón, ksa, kuwait, méxico y omán",
@@ -55,17 +55,17 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-18-pro-colors.png",
         "url_specs": "https://support.apple.com/148590",
         "colores": [
-            "Plata",
-            "Negro",
             "Azul glacial",
-            "Aluminio",
-            "Burdeos"
+            "Burdeos",
+            "Negro",
+            "Plata",
+            "Aluminio"
         ],
         "capacidades": [
+            "2 TB",
             "512 GB",
             "256 GB",
-            "1 TB",
-            "2 TB"
+            "1 TB"
         ],
         "modelos": {
             "A3472": "Ee. uu., puerto rico",
@@ -81,10 +81,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17e/iphone-17e-colors.png",
         "url_specs": "https://support.apple.com/126470",
         "colores": [
+            "Aluminio",
             "Negro",
-            "Blanco",
             "Rosa palo",
-            "Aluminio"
+            "Blanco"
         ],
         "capacidades": [
             "512 GB",
@@ -104,15 +104,15 @@
         "url_specs": "https://support.apple.com/125091",
         "colores": [
             "Naranja cósmico",
-            "Azul oscuro",
             "Aluminio",
+            "Azul oscuro",
             "Plata"
         ],
         "capacidades": [
+            "2 TB",
             "512 GB",
             "256 GB",
-            "1 TB",
-            "2 TB"
+            "1 TB"
         ],
         "modelos": {
             "A3257": "Estados unidos, puerto rico",
@@ -129,8 +129,8 @@
         "url_specs": "https://support.apple.com/125090",
         "colores": [
             "Naranja cósmico",
-            "Azul oscuro",
             "Aluminio",
+            "Azul oscuro",
             "Plata"
         ],
         "capacidades": [
@@ -154,10 +154,10 @@
         "colores": [
             "Lavanda",
             "Azul neblina",
-            "Negro",
             "Verde salvia",
-            "Blanco",
-            "Aluminio"
+            "Negro",
+            "Aluminio",
+            "Blanco"
         ],
         "capacidades": [
             "512 GB",
@@ -177,9 +177,9 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-air-colors.png",
         "url_specs": "https://support.apple.com/125092",
         "colores": [
-            "Azul cielo",
-            "Negro espacial",
             "Dorado claro",
+            "Negro espacial",
+            "Azul cielo",
             "Blanco nube"
         ],
         "capacidades": [
@@ -202,8 +202,8 @@
         "url_specs": "https://support.apple.com/122208",
         "colores": [
             "Negro",
-            "Blanco",
-            "Aluminio"
+            "Aluminio",
+            "Blanco"
         ],
         "capacidades": [
             "512 GB",
@@ -224,10 +224,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16-pro-max-colors.png",
         "url_specs": "https://support.apple.com/121032",
         "colores": [
-            "Titanio blanco",
-            "Titanio desierto",
+            "Titanio natural",
             "Titanio negro",
-            "Titanio natural"
+            "Titanio desierto",
+            "Titanio blanco"
         ],
         "capacidades": [
             "512 GB",
@@ -248,16 +248,16 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16-pro-colors.png",
         "url_specs": "https://support.apple.com/121031",
         "colores": [
-            "Titanio blanco",
-            "Titanio desierto",
+            "Titanio natural",
             "Titanio negro",
-            "Titanio natural"
+            "Titanio desierto",
+            "Titanio blanco"
         ],
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A3083": "Estados unidos, puerto rico",
@@ -274,11 +274,11 @@
         "url_specs": "https://support.apple.com/121030",
         "colores": [
             "Verde azulado",
-            "Rosa",
+            "Azul ultramar",
             "Negro",
-            "Blanco",
+            "Rosa",
             "Aluminio",
-            "Azul ultramar"
+            "Blanco"
         ],
         "capacidades": [
             "512 GB",
@@ -300,11 +300,11 @@
         "url_specs": "https://support.apple.com/121029",
         "colores": [
             "Verde azulado",
-            "Rosa",
+            "Azul ultramar",
             "Negro",
-            "Blanco",
+            "Rosa",
             "Aluminio",
-            "Azul ultramar"
+            "Blanco"
         ],
         "capacidades": [
             "512 GB",
@@ -325,10 +325,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15-pro-max.png",
         "url_specs": "https://support.apple.com/kb/SP904?locale=es_ES",
         "colores": [
-            "Titanio blanco",
+            "Titanio natural",
             "Titanio azul",
             "Titanio negro",
-            "Titanio natural"
+            "Titanio blanco"
         ],
         "capacidades": [
             "512 GB",
@@ -349,16 +349,16 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15-pro.png",
         "url_specs": "https://support.apple.com/kb/SP903?locale=es_ES",
         "colores": [
-            "Titanio blanco",
+            "Titanio natural",
             "Titanio azul",
             "Titanio negro",
-            "Titanio natural"
+            "Titanio blanco"
         ],
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A2848": "Estados unidos, puerto rico",
@@ -374,12 +374,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15-plus.png",
         "url_specs": "https://support.apple.com/kb/SP902?locale=es_ES",
         "colores": [
-            "Rosa",
             "Negro",
+            "Rosa",
             "Amarillo",
+            "Aluminio",
             "Azul",
-            "Verde",
-            "Aluminio"
+            "Verde"
         ],
         "capacidades": [
             "512 GB",
@@ -400,12 +400,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15.png",
         "url_specs": "https://support.apple.com/kb/SP901?locale=es_ES",
         "colores": [
-            "Rosa",
             "Negro",
+            "Rosa",
             "Amarillo",
+            "Aluminio",
             "Azul",
-            "Verde",
-            "Aluminio"
+            "Verde"
         ],
         "capacidades": [
             "512 GB",
@@ -426,16 +426,16 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-pro-max-colors.png",
         "url_specs": "https://support.apple.com/kb/SP876?locale=es_ES",
         "colores": [
+            "Morado oscuro",
             "Oro",
             "Negro espacial",
-            "Morado oscuro",
             "Plata"
         ],
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A2651": "Estados unidos, puerto rico",
@@ -452,16 +452,16 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-pro-colors.png",
         "url_specs": "https://support.apple.com/kb/SP875?locale=es_ES",
         "colores": [
+            "Morado oscuro",
             "Oro",
             "Negro espacial",
-            "Morado oscuro",
             "Plata"
         ],
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A2650": "Estados unidos, puerto rico",
@@ -479,12 +479,12 @@
         "url_specs": "https://support.apple.com/kb/SP874?locale=es_ES",
         "colores": [
             "Blanco estrella",
-            "Amarillo",
-            "Medianoche",
-            "Azul",
             "(product)red",
+            "Medianoche",
+            "Amarillo",
+            "Aluminio",
             "Morado",
-            "Aluminio"
+            "Azul"
         ],
         "capacidades": [
             "512 GB",
@@ -507,12 +507,12 @@
         "url_specs": "https://support.apple.com/kb/SP873?locale=es_ES",
         "colores": [
             "Blanco estrella",
-            "Amarillo",
-            "Medianoche",
-            "Azul",
             "(product)red",
+            "Medianoche",
+            "Amarillo",
+            "Aluminio",
             "Morado",
-            "Aluminio"
+            "Azul"
         ],
         "capacidades": [
             "512 GB",
@@ -534,10 +534,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-se-3rd-gen-colors.png",
         "url_specs": "https://support.apple.com/kb/SP867?locale=es_ES",
         "colores": [
-            "(product)red",
             "Blanco estrella",
-            "Medianoche",
-            "Aluminio"
+            "(product)red",
+            "Aluminio",
+            "Medianoche"
         ],
         "capacidades": [
             "64 GB",
@@ -559,17 +559,17 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-spring-iphone13-pro-max-colors.png",
         "url_specs": "https://support.apple.com/kb/SP848?locale=es_ES",
         "colores": [
-            "Oro",
-            "Plata",
-            "Grafito",
             "Verde alpino",
+            "Grafito",
+            "Plata",
+            "Oro",
             "Azul sierra"
         ],
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A2484": "Estados unidos",
@@ -586,17 +586,17 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-spring-iphone13-pro-colors.png",
         "url_specs": "https://support.apple.com/kb/SP852?locale=es_ES",
         "colores": [
-            "Oro",
-            "Plata",
-            "Grafito",
             "Verde alpino",
+            "Grafito",
+            "Plata",
+            "Oro",
             "Azul sierra"
         ],
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A2483": "Estados unidos",
@@ -613,13 +613,13 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-spring-iphone13-colors.png",
         "url_specs": "https://support.apple.com/kb/SP851?locale=es_ES",
         "colores": [
-            "Rosa",
             "Blanco estrella",
-            "Medianoche",
-            "Azul",
             "(product)red",
-            "Verde",
-            "Aluminio"
+            "Rosa",
+            "Medianoche",
+            "Aluminio",
+            "Azul",
+            "Verde"
         ],
         "capacidades": [
             "512 GB",
@@ -641,13 +641,13 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-iphone13-mini-colors.png",
         "url_specs": "https://support.apple.com/kb/SP847?locale=es_ES",
         "colores": [
-            "Rosa",
             "Blanco estrella",
-            "Medianoche",
-            "Azul",
             "(product)red",
-            "Verde",
-            "Aluminio"
+            "Rosa",
+            "Medianoche",
+            "Aluminio",
+            "Azul",
+            "Verde"
         ],
         "capacidades": [
             "512 GB",
@@ -670,8 +670,8 @@
         "url_specs": "https://support.apple.com/kb/SP832?locale=es_ES",
         "colores": [
             "Oro",
-            "Grafito",
             "Azul pacífico",
+            "Grafito",
             "Plata"
         ],
         "capacidades": [
@@ -694,8 +694,8 @@
         "url_specs": "https://support.apple.com/kb/SP831?locale=es_ES",
         "colores": [
             "Oro",
-            "Grafito",
             "Azul pacífico",
+            "Grafito",
             "Plata"
         ],
         "capacidades": [
@@ -718,12 +718,12 @@
         "url_specs": "https://support.apple.com/kb/SP830?locale=es_ES",
         "colores": [
             "Negro",
-            "Azul",
             "(product)red",
-            "Verde",
+            "Aluminio",
             "Blanco",
             "Morado",
-            "Aluminio"
+            "Azul",
+            "Verde"
         ],
         "capacidades": [
             "64 GB",
@@ -745,12 +745,12 @@
         "url_specs": "https://support.apple.com/kb/SP829?locale=es_ES",
         "colores": [
             "Negro",
-            "Azul",
             "(product)red",
-            "Verde",
+            "Aluminio",
             "Blanco",
             "Morado",
-            "Aluminio"
+            "Azul",
+            "Verde"
         ],
         "capacidades": [
             "64 GB",
@@ -771,10 +771,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-se/iphone-se-2nd-gen-colors.jpg",
         "url_specs": "https://support.apple.com/kb/SP820?locale=es_ES",
         "colores": [
-            "(product)red",
             "Negro",
-            "Blanco",
-            "Aluminio"
+            "(product)red",
+            "Aluminio",
+            "Blanco"
         ],
         "capacidades": [
             "64 GB",
@@ -794,14 +794,14 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/identify-iphone-11pro.jpg",
         "url_specs": "https://support.apple.com/kb/SP805?locale=es_ES",
         "colores": [
-            "Oro",
             "Gris espacial",
+            "Oro",
             "Verde noche",
             "Plata"
         ],
         "capacidades": [
-            "512 GB",
             "64 GB",
+            "512 GB",
             "256 GB"
         ],
         "modelos": {
@@ -817,14 +817,14 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/identify-iphone-11pro-max.jpg",
         "url_specs": "https://support.apple.com/kb/SP806?locale=es_ES",
         "colores": [
-            "Oro",
             "Gris espacial",
+            "Oro",
             "Verde noche",
             "Plata"
         ],
         "capacidades": [
-            "512 GB",
             "64 GB",
+            "512 GB",
             "256 GB"
         ],
         "modelos": {
@@ -841,12 +841,12 @@
         "url_specs": "https://support.apple.com/kb/SP804?locale=es_ES",
         "colores": [
             "Negro",
-            "Amarillo",
             "(product)red",
-            "Verde",
-            "Blanco",
             "Malva",
-            "Aluminio"
+            "Amarillo",
+            "Aluminio",
+            "Blanco",
+            "Verde"
         ],
         "capacidades": [
             "64 GB",
@@ -866,14 +866,14 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-xs-colors.jpg",
         "url_specs": "https://support.apple.com/kb/SP779?locale=es_ES",
         "colores": [
-            "Oro",
             "Gris espacial",
+            "Oro",
             "Acero inoxidable",
             "Plata"
         ],
         "capacidades": [
-            "512 GB",
             "64 GB",
+            "512 GB",
             "256 GB"
         ],
         "modelos": {
@@ -891,14 +891,14 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-xs-max-colors.jpg",
         "url_specs": "https://support.apple.com/kb/SP780?locale=es_ES",
         "colores": [
-            "Oro",
             "Gris espacial",
+            "Oro",
             "Acero inoxidable",
             "Plata"
         ],
         "capacidades": [
-            "512 GB",
             "64 GB",
+            "512 GB",
             "256 GB"
         ],
         "modelos": {
@@ -917,12 +917,12 @@
         "url_specs": "https://support.apple.com/kb/SP781?locale=es_ES",
         "colores": [
             "Negro",
-            "Coral",
-            "Amarillo",
-            "Azul",
             "(product)red",
+            "Amarillo",
+            "Aluminio",
             "Blanco",
-            "Aluminio"
+            "Azul",
+            "Coral"
         ],
         "capacidades": [
             "64 GB",
@@ -965,11 +965,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-8/iphone-8-colors.jpg",
         "url_specs": "https://support.apple.com/kb/SP767?locale=es_ES",
         "colores": [
-            "Plateado",
-            "Gris espacial",
             "Dorado",
+            "Gris espacial",
             "(product)red",
-            "Aluminio"
+            "Aluminio",
+            "Plateado"
         ],
         "capacidades": [
             "64 GB",
@@ -989,11 +989,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-8-plus/iphone-8plus-colors.jpg",
         "url_specs": "https://support.apple.com/kb/SP768?locale=es_ES",
         "colores": [
-            "Plateado",
-            "Gris espacial",
             "Dorado",
+            "Gris espacial",
             "(product)red",
-            "Aluminio"
+            "Aluminio",
+            "Plateado"
         ],
         "capacidades": [
             "64 GB",
@@ -1013,13 +1013,13 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-7/iphone7-colors.jpg",
         "url_specs": "https://support.apple.com/kb/SP743?locale=es_ES",
         "colores": [
-            "Oro",
             "Negro brillante",
-            "Plateado",
             "Negro",
-            "Oro rosa",
             "(product)red",
-            "Aluminio"
+            "Oro rosa",
+            "Oro",
+            "Aluminio",
+            "Plateado"
         ],
         "capacidades": [
             "32 GB",
@@ -1039,13 +1039,13 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-7-plus/iphone7plus-colors.jpg",
         "url_specs": "https://support.apple.com/kb/SP744?locale=es_ES",
         "colores": [
-            "Oro",
             "Negro brillante",
-            "Plateado",
             "Negro",
-            "Oro rosa",
             "(product)red",
-            "Aluminio"
+            "Oro rosa",
+            "Oro",
+            "Aluminio",
+            "Plateado"
         ],
         "capacidades": [
             "32 GB",
@@ -1065,18 +1065,18 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-se/iphone-se-colors.jpg",
         "url_specs": "https://support.apple.com/kb/SP738?locale=es_ES",
         "colores": [
-            "Gris espacial",
-            "Plateado",
             "Dorado",
+            "Gris espacial",
+            "Acero inoxidable",
             "Oro rosa",
             "Aluminio",
-            "Acero inoxidable"
+            "Plateado"
         ],
         "capacidades": [
-            "32 GB",
+            "64 GB",
             "16 GB",
             "128 GB",
-            "64 GB"
+            "32 GB"
         ],
         "modelos": {
             "A1723": "Región global o no especificada",
@@ -1091,17 +1091,17 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-6s-colors.jpg",
         "url_specs": "https://support.apple.com/kb/SP726?locale=es_ES",
         "colores": [
-            "Gris espacial",
-            "Plateado",
             "Dorado",
+            "Gris espacial",
             "Oro rosa",
-            "Aluminio"
+            "Aluminio",
+            "Plateado"
         ],
         "capacidades": [
-            "32 GB",
+            "64 GB",
             "16 GB",
             "128 GB",
-            "64 GB"
+            "32 GB"
         ],
         "modelos": {
             "A1633": "Región global o no especificada",
@@ -1116,17 +1116,17 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-6splus-colors.jpg",
         "url_specs": "https://support.apple.com/kb/SP727?locale=es_ES",
         "colores": [
-            "Gris espacial",
-            "Plateado",
             "Dorado",
+            "Gris espacial",
             "Oro rosa",
-            "Aluminio"
+            "Aluminio",
+            "Plateado"
         ],
         "capacidades": [
-            "32 GB",
+            "64 GB",
             "16 GB",
             "128 GB",
-            "64 GB"
+            "32 GB"
         ],
         "modelos": {
             "A1634": "Región global o no especificada",
@@ -1142,15 +1142,15 @@
         "url_specs": "https://support.apple.com/kb/SP705?locale=es_ES",
         "colores": [
             "Gris espacial",
-            "Plateado",
             "Dorado",
+            "Plateado",
             "Aluminio"
         ],
         "capacidades": [
-            "32 GB",
+            "64 GB",
             "16 GB",
             "128 GB",
-            "64 GB"
+            "32 GB"
         ],
         "modelos": {
             "A1549": "Región global o no especificada",
@@ -1166,8 +1166,8 @@
         "url_specs": "https://support.apple.com/kb/SP706?locale=es_ES",
         "colores": [
             "Gris espacial",
-            "Plateado",
             "Dorado",
+            "Plateado",
             "Aluminio"
         ],
         "capacidades": [
@@ -1189,14 +1189,14 @@
         "url_specs": "https://support.apple.com/kb/SP685?locale=es_ES",
         "colores": [
             "Gris espacial",
-            "Plateado",
             "Dorado",
+            "Plateado",
             "Aluminio"
         ],
         "capacidades": [
-            "32 GB",
+            "64 GB",
             "16 GB",
-            "64 GB"
+            "32 GB"
         ],
         "modelos": {
             "A1453": "Región global o no especificada",
@@ -1216,14 +1216,14 @@
         "colores": [
             "Rosa",
             "Amarillo",
+            "Blanco",
             "Azul",
-            "Verde",
-            "Blanco"
+            "Verde"
         ],
         "capacidades": [
-            "32 GB",
             "16 GB",
-            "8 GB"
+            "8 GB",
+            "32 GB"
         ],
         "modelos": {
             "A1456": "Región global o no especificada",
@@ -1241,13 +1241,13 @@
         "url_specs": "https://support.apple.com/kb/SP655?locale=es_ES",
         "colores": [
             "Negro",
-            "Blanco",
-            "Aluminio"
+            "Aluminio",
+            "Blanco"
         ],
         "capacidades": [
-            "32 GB",
+            "64 GB",
             "16 GB",
-            "64 GB"
+            "32 GB"
         ],
         "modelos": {
             "A1428": "Región global o no especificada",
@@ -1266,10 +1266,10 @@
             "Blanco"
         ],
         "capacidades": [
-            "32 GB",
-            "16 GB",
             "64 GB",
-            "8 GB"
+            "16 GB",
+            "8 GB",
+            "32 GB"
         ],
         "modelos": {
             "A1431": "Región global o no especificada",
@@ -1287,9 +1287,9 @@
             "Blanco"
         ],
         "capacidades": [
-            "32 GB",
             "16 GB",
-            "8 GB"
+            "8 GB",
+            "32 GB"
         ],
         "modelos": {
             "A1349": "Región global o no especificada",
@@ -1307,9 +1307,9 @@
             "Blanco"
         ],
         "capacidades": [
-            "32 GB",
             "16 GB",
-            "8 GB"
+            "8 GB",
+            "32 GB"
         ],
         "modelos": {
             "A1325": "Región global o no especificada",
@@ -1344,9 +1344,9 @@
             "Aluminio"
         ],
         "capacidades": [
-            "4 GB",
             "16 GB",
-            "8 GB"
+            "8 GB",
+            "4 GB"
         ],
         "modelos": {
             "A1203": "Región global o no especificada",
@@ -1367,10 +1367,10 @@
             "Negro"
         ],
         "capacidades": [
+            "2 TB",
             "512 GB",
             "256 GB",
-            "1 TB",
-            "2 TB"
+            "1 TB"
         ],
         "modelos": {
             "A3360": "Región global o no especificada",
@@ -1388,10 +1388,10 @@
             "Negro"
         ],
         "capacidades": [
+            "2 TB",
             "512 GB",
             "256 GB",
-            "1 TB",
-            "2 TB"
+            "1 TB"
         ],
         "modelos": {
             "A3357": "Región global o no especificada",
@@ -1409,10 +1409,10 @@
             "Negro"
         ],
         "capacidades": [
+            "2 TB",
             "512 GB",
             "256 GB",
-            "1 TB",
-            "2 TB"
+            "1 TB"
         ],
         "modelos": {
             "A2925": "Región global o no especificada",
@@ -1430,10 +1430,10 @@
             "Negro"
         ],
         "capacidades": [
+            "2 TB",
             "512 GB",
             "256 GB",
-            "1 TB",
-            "2 TB"
+            "1 TB"
         ],
         "modelos": {
             "A2836": "Región global o no especificada",
@@ -1451,11 +1451,11 @@
             "Negro"
         ],
         "capacidades": [
-            "1 TB",
+            "256 GB",
             "512 GB",
-            "2 TB",
+            "1 TB",
             "128 GB",
-            "256 GB"
+            "2 TB"
         ],
         "modelos": {
             "A2436": "Región global o no especificada",
@@ -1474,12 +1474,12 @@
             "Negro"
         ],
         "capacidades": [
-            "1 TB",
+            "256 GB",
             "4 GB",
             "512 GB",
-            "2 TB",
+            "1 TB",
             "128 GB",
-            "256 GB"
+            "2 TB"
         ],
         "modelos": {
             "A2759": "Región global o no especificada",
@@ -1498,11 +1498,11 @@
             "Negro"
         ],
         "capacidades": [
-            "1 TB",
+            "256 GB",
             "512 GB",
-            "2 TB",
+            "1 TB",
             "128 GB",
-            "256 GB"
+            "2 TB"
         ],
         "modelos": {
             "A2378": "Región global o no especificada",
@@ -1521,11 +1521,11 @@
             "Negro"
         ],
         "capacidades": [
-            "1 TB",
+            "256 GB",
             "512 GB",
-            "2 TB",
+            "1 TB",
             "128 GB",
-            "256 GB"
+            "2 TB"
         ],
         "modelos": {
             "A2377": "Región global o no especificada",
@@ -1546,8 +1546,8 @@
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A2229": "Región global o no especificada",
@@ -1568,8 +1568,8 @@
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A2228": "Región global o no especificada",
@@ -1588,8 +1588,8 @@
             "Negro"
         ],
         "capacidades": [
-            "512 GB",
             "64 GB",
+            "512 GB",
             "256 GB",
             "1 TB"
         ],
@@ -1610,8 +1610,8 @@
             "Negro"
         ],
         "capacidades": [
-            "512 GB",
             "64 GB",
+            "512 GB",
             "256 GB",
             "1 TB"
         ],
@@ -1633,8 +1633,8 @@
             "Blanco"
         ],
         "capacidades": [
-            "512 GB",
             "64 GB",
+            "512 GB",
             "256 GB"
         ],
         "modelos": {
@@ -1654,8 +1654,8 @@
             "Blanco"
         ],
         "capacidades": [
-            "512 GB",
             "64 GB",
+            "512 GB",
             "256 GB"
         ],
         "modelos": {
@@ -1717,8 +1717,8 @@
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A3461": "Región global o no especificada",
@@ -1738,8 +1738,8 @@
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A3459": "Región global o no especificada",
@@ -1759,8 +1759,8 @@
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A3268": "Región global o no especificada",
@@ -1780,8 +1780,8 @@
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A3266": "Región global o no especificada",
@@ -1801,8 +1801,8 @@
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A2898": "Región global o no especificada",
@@ -1822,8 +1822,8 @@
         "capacidades": [
             "512 GB",
             "256 GB",
-            "1 TB",
-            "128 GB"
+            "128 GB",
+            "1 TB"
         ],
         "modelos": {
             "A2902": "Región global o no especificada",
@@ -1902,11 +1902,11 @@
             "Blanco"
         ],
         "capacidades": [
-            "32 GB",
-            "64 GB",
-            "2 TB",
             "16 GB",
-            "128 GB"
+            "32 GB",
+            "128 GB",
+            "2 TB",
+            "64 GB"
         ],
         "modelos": {
             "A1566": "Región global o no especificada",
@@ -1924,15 +1924,35 @@
             "Blanco"
         ],
         "capacidades": [
-            "32 GB",
+            "64 GB",
             "16 GB",
             "128 GB",
-            "64 GB"
+            "32 GB"
         ],
         "modelos": {
             "A1474": "Región global o no especificada",
             "A1475": "Región global o no especificada",
             "A1476": "Región global o no especificada"
+        }
+    },
+    "ipad_mini_a20_pro": {
+        "categoria": "iPad",
+        "nombre": "iPad mini (A20 Pro)",
+        "año": 2026,
+        "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad-mini/ipad-mini-2026-colors.png",
+        "url_specs": "https://support.apple.com/149482",
+        "colores": [
+            "Consultar Especificaciones"
+        ],
+        "capacidades": [
+            "512 GB",
+            "256 GB",
+            "128 GB"
+        ],
+        "modelos": {
+            "A3595": "Región global o no especificada",
+            "A3596": "Región global o no especificada",
+            "A3597": "Región global o no especificada"
         }
     },
     "ipad_mini_a17_pro": {
@@ -2006,10 +2026,10 @@
         ],
         "capacidades": [
             "4 GB",
-            "32 GB",
-            "64 GB",
             "16 GB",
-            "128 GB"
+            "32 GB",
+            "128 GB",
+            "64 GB"
         ],
         "modelos": {
             "A1538": "Región global o no especificada",
@@ -2047,11 +2067,11 @@
             "Blanco"
         ],
         "capacidades": [
-            "32 GB",
-            "64 GB",
-            "2 TB",
             "16 GB",
-            "128 GB"
+            "32 GB",
+            "128 GB",
+            "2 TB",
+            "64 GB"
         ],
         "modelos": {
             "A1489": "Región global o no especificada",
@@ -2070,9 +2090,9 @@
             "Blanco"
         ],
         "capacidades": [
-            "32 GB",
+            "64 GB",
             "16 GB",
-            "64 GB"
+            "32 GB"
         ],
         "modelos": {
             "A1432": "Región global o no especificada",
@@ -2151,9 +2171,9 @@
             "Blanco"
         ],
         "capacidades": [
+            "8 GB",
             "32 GB",
-            "128 GB",
-            "8 GB"
+            "128 GB"
         ],
         "modelos": {
             "A2270": "Región global o no especificada",
@@ -2232,10 +2252,10 @@
         ],
         "capacidades": [
             "4 GB",
-            "32 GB",
-            "64 GB",
             "16 GB",
-            "128 GB"
+            "32 GB",
+            "128 GB",
+            "64 GB"
         ],
         "modelos": {
             "A1458": "Región global o no especificada",
@@ -2254,9 +2274,9 @@
             "Blanco"
         ],
         "capacidades": [
-            "32 GB",
+            "64 GB",
             "16 GB",
-            "64 GB"
+            "32 GB"
         ],
         "modelos": {
             "A1416": "Región global o no especificada",
@@ -2275,10 +2295,10 @@
             "Blanco"
         ],
         "capacidades": [
-            "32 GB",
+            "64 GB",
             "16 GB",
             "2 TB",
-            "64 GB"
+            "32 GB"
         ],
         "modelos": {
             "A1395": "Región global o no especificada",
@@ -2296,9 +2316,9 @@
             "Negro"
         ],
         "capacidades": [
-            "32 GB",
+            "64 GB",
             "16 GB",
-            "64 GB"
+            "32 GB"
         ],
         "modelos": {
             "A1219": "Región global o no especificada",
@@ -3362,10 +3382,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/macbook-air/macbook-air-15in-m5-colors.png",
         "url_specs": "https://support.apple.com/es-es/126321",
         "colores": [
-            "Blanco estrella",
             "Azul cielo",
-            "Plata",
-            "Medianoche"
+            "Medianoche",
+            "Blanco estrella",
+            "Plata"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -3392,10 +3412,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/macbook-air/macbook-air-13in-m5-colors.png",
         "url_specs": "https://support.apple.com/es-es/126320",
         "colores": [
-            "Blanco estrella",
             "Azul cielo",
-            "Plata",
-            "Medianoche"
+            "Medianoche",
+            "Blanco estrella",
+            "Plata"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -3421,10 +3441,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/macbook-air/2025-macbook-air-15in-colors.png",
         "url_specs": "https://support.apple.com/es-es/122210",
         "colores": [
-            "Blanco estrella",
             "Azul cielo",
-            "Plata",
-            "Medianoche"
+            "Medianoche",
+            "Blanco estrella",
+            "Plata"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -3454,10 +3474,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/macbook-air/2025-macbook-air-13in-colors.png",
         "url_specs": "https://support.apple.com/es-es/122209",
         "colores": [
-            "Blanco estrella",
             "Azul cielo",
-            "Plata",
-            "Medianoche"
+            "Medianoche",
+            "Blanco estrella",
+            "Plata"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -3488,9 +3508,9 @@
         "url_specs": "https://support.apple.com/es-es/118552",
         "colores": [
             "Gris espacial",
+            "Medianoche",
             "Blanco estrella",
-            "Plata",
-            "Medianoche"
+            "Plata"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -3519,9 +3539,9 @@
         "url_specs": "https://support.apple.com/es-es/118551",
         "colores": [
             "Gris espacial",
+            "Medianoche",
             "Blanco estrella",
-            "Plata",
-            "Medianoche"
+            "Plata"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -3551,9 +3571,9 @@
         "url_specs": "https://support.apple.com/es-es/111346",
         "colores": [
             "Gris espacial",
+            "Medianoche",
             "Blanco estrella",
-            "Plata",
-            "Medianoche"
+            "Plata"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -3578,9 +3598,9 @@
         "url_specs": "https://support.apple.com/es-es/111867",
         "colores": [
             "Gris espacial",
+            "Medianoche",
             "Blanco estrella",
-            "Plata",
-            "Medianoche"
+            "Plata"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -3603,8 +3623,8 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/macbook-air/macbook-air-2020-late-device.jpg",
         "url_specs": "https://support.apple.com/es-es/111883",
         "colores": [
-            "Oro",
             "Gris espacial",
+            "Oro",
             "Plata"
         ],
         "capacidades": [
@@ -3626,8 +3646,8 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/macbook-air/macbook-air-2020-device.jpg",
         "url_specs": "https://support.apple.com/es-es/111991",
         "colores": [
-            "Oro",
             "Gris espacial",
+            "Oro",
             "Plata"
         ],
         "capacidades": [
@@ -3650,8 +3670,8 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/macbook-air/macbook-air-2018-device.jpg",
         "url_specs": "https://support.apple.com/es-es/111948",
         "colores": [
-            "Oro",
             "Gris espacial",
+            "Oro",
             "Plata"
         ],
         "capacidades": [
@@ -3676,8 +3696,8 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/macbook-air/macbook-air-2018-device.jpg",
         "url_specs": "https://support.apple.com/es-es/111933",
         "colores": [
-            "Oro",
             "Gris espacial",
+            "Oro",
             "Plata"
         ],
         "capacidades": [
@@ -3951,6 +3971,111 @@
             "MC234xx/A": "Número de pieza comercial"
         }
     },
+    "imac_24_pulgadas,_m6,_cuatro_puertos": {
+        "categoria": "Mac",
+        "nombre": "iMac (24 pulgadas, M6, cuatro puertos)",
+        "año": 2026,
+        "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/imac/imac-24in-m6-four-ports-colors.png",
+        "url_specs": "https://support.apple.com/es-es/148299",
+        "colores": [
+            "Naranja",
+            "Rosa",
+            "Plata",
+            "Amarillo",
+            "Morado",
+            "Azul",
+            "Verde"
+        ],
+        "capacidades": [
+            "Consultar Especificaciones"
+        ],
+        "modelos": {
+            "MH114xx/A": "Número de pieza comercial",
+            "MH154xx/A": "Número de pieza comercial",
+            "MH164xx/A": "Número de pieza comercial",
+            "MH174xx/A": "Número de pieza comercial",
+            "MH184xx/A": "Número de pieza comercial",
+            "MH194xx/A": "Número de pieza comercial",
+            "MH1D4xx/A": "Número de pieza comercial",
+            "MH1F4xx/A": "Número de pieza comercial",
+            "MH1G4xx/A": "Número de pieza comercial",
+            "MH1H4xx/A": "Número de pieza comercial",
+            "MH1J4xx/A": "Número de pieza comercial",
+            "MH1N4xx/A": "Número de pieza comercial",
+            "MH1P4xx/A": "Número de pieza comercial",
+            "MH1Q4xx/A": "Número de pieza comercial",
+            "MH1R4xx/A": "Número de pieza comercial",
+            "MH1W4xx/A": "Número de pieza comercial",
+            "MH1X4xx/A": "Número de pieza comercial",
+            "MH204xx/A": "Número de pieza comercial",
+            "MH214xx/A": "Número de pieza comercial",
+            "MH224xx/A": "Número de pieza comercial",
+            "MH234xx/A": "Número de pieza comercial",
+            "MH244xx/A": "Número de pieza comercial",
+            "MH254xx/A": "Número de pieza comercial",
+            "MH264xx/A": "Número de pieza comercial",
+            "MH274xx/A": "Número de pieza comercial",
+            "MH284xx/A": "Número de pieza comercial",
+            "MH294xx/A": "Número de pieza comercial",
+            "MH2A4xx/A": "Número de pieza comercial",
+            "MH2C4xx/A": "Número de pieza comercial",
+            "MH2D4xx/A": "Número de pieza comercial",
+            "MH2E4xx/A": "Número de pieza comercial",
+            "MH2F4xx/A": "Número de pieza comercial",
+            "MH2G4xx/A": "Número de pieza comercial",
+            "MH2H4xx/A": "Número de pieza comercial",
+            "MH2J4xx/A": "Número de pieza comercial",
+            "MH2K4xx/A": "Número de pieza comercial",
+            "MH2L4xx/A": "Número de pieza comercial",
+            "MH2M4xx/A": "Número de pieza comercial",
+            "MH2N4xx/A": "Número de pieza comercial",
+            "MH2P4xx/A": "Número de pieza comercial",
+            "MH2Q4xx/A": "Número de pieza comercial",
+            "MH2T4xx/A": "Número de pieza comercial",
+            "MH2U4xx/A": "Número de pieza comercial",
+            "MH2V4xx/A": "Número de pieza comercial",
+            "MH2W4xx/A": "Número de pieza comercial",
+            "MH2X4xx/A": "Número de pieza comercial",
+            "MH2Y4xx/A": "Número de pieza comercial"
+        }
+    },
+    "imac_24_pulgadas,_m6,_dos_puertos": {
+        "categoria": "Mac",
+        "nombre": "iMac (24 pulgadas, M6, dos puertos)",
+        "año": 2026,
+        "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/imac/imac-24in-m6-two-ports-colors.png",
+        "url_specs": "https://support.apple.com/es-es/148298",
+        "colores": [
+            "Naranja",
+            "Rosa",
+            "Plata",
+            "Amarillo",
+            "Morado",
+            "Azul",
+            "Verde"
+        ],
+        "capacidades": [
+            "Consultar Especificaciones"
+        ],
+        "modelos": {
+            "MH064xx/A": "Número de pieza comercial",
+            "MH074xx/A": "Número de pieza comercial",
+            "MH084xx/A": "Número de pieza comercial",
+            "MH094xx/A": "Número de pieza comercial",
+            "MH0A4xx/A": "Número de pieza comercial",
+            "MH0D4xx/A": "Número de pieza comercial",
+            "MH0F4xx/A": "Número de pieza comercial",
+            "MH0G4xx/A": "Número de pieza comercial",
+            "MH0J4xx/A": "Número de pieza comercial",
+            "MH0M4xx/A": "Número de pieza comercial",
+            "MH0Q4xx/A": "Número de pieza comercial",
+            "MH0U4xx/A": "Número de pieza comercial",
+            "MH0V4xx/A": "Número de pieza comercial",
+            "MH0W4xx/A": "Número de pieza comercial",
+            "MH0X4xx/A": "Número de pieza comercial",
+            "MH104xx/A": "Número de pieza comercial"
+        }
+    },
     "imac_24_pulgadas,_2024,_cuatro_puertos": {
         "categoria": "Mac",
         "nombre": "iMac (24 pulgadas, 2024, cuatro puertos)",
@@ -3958,13 +4083,13 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/imac/imac-24in-2024-four-ports-colors.png",
         "url_specs": "https://support.apple.com/es-es/121557",
         "colores": [
+            "Naranja",
             "Rosa",
             "Plata",
-            "Naranja",
             "Amarillo",
+            "Morado",
             "Azul",
-            "Verde",
-            "Morado"
+            "Verde"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -4023,38 +4148,38 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/imac/imac-24in-2023-two-ports-colors.png",
         "url_specs": "https://support.apple.com/es-es/117733",
         "colores": [
-            "Mqra3xx/a",
-            "Verde identificador de modelo: mac15",
-            "Mqrx3xx/a",
-            "Mqrw3xx/a",
-            "Mqrr3xx/a",
-            "Mqrc3xx/a",
-            "Mqrt3xx/a",
-            "Cuatro puertos)",
-            "Mqrl3xx/a",
-            "4 números de pieza: mqr93xx/a",
-            "Mqrp3xx/a",
-            "Morado",
-            "2023",
-            "Amarillo identificador de modelo: mac15",
-            "Mqrn3xx/a",
-            "Mqrq3xx/a",
-            "Mqrm3xx/a",
-            "Rosa",
-            "Mqry3xx/a sistema operativo más reciente compatible: macos 27 golden gate especificaciones técnicas para imac (24 pulgadas",
-            "Naranja",
-            "Mqrd3xx/a sistema operativo más reciente compatible: macos 27 golden gate especificaciones técnicas para imac (24 pulgadas",
-            "Amarillo",
-            "5 números de pieza: mqrj3xx/a",
-            "Azul",
-            "Verde",
-            "Dos puertos)",
-            "Plata",
             "Mqrv3xx/a",
             "Mqru3xx/a",
+            "Naranja",
+            "Mqrw3xx/a",
+            "Rosa",
+            "Dos puertos)",
+            "Mqrq3xx/a",
+            "Mqrp3xx/a",
             "Mqrk3xx/a",
+            "Mqrr3xx/a",
+            "Verde identificador de modelo: mac15",
+            "Mqrn3xx/a",
+            "Mqrt3xx/a",
+            "Mqry3xx/a sistema operativo más reciente compatible: macos 27 golden gate especificaciones técnicas para imac (24 pulgadas",
+            "4 números de pieza: mqr93xx/a",
+            "Amarillo",
+            "Mqrl3xx/a",
             "Dos puertos) manual de uso del imac (24 pulgadas",
-            "Cuatro puertos) manual de uso del mac (24 pulgadas"
+            "Mqrx3xx/a",
+            "5 números de pieza: mqrj3xx/a",
+            "2023",
+            "Mqrc3xx/a",
+            "Mqrm3xx/a",
+            "Plata",
+            "Cuatro puertos)",
+            "Azul",
+            "Amarillo identificador de modelo: mac15",
+            "Cuatro puertos) manual de uso del mac (24 pulgadas",
+            "Mqra3xx/a",
+            "Morado",
+            "Mqrd3xx/a sistema operativo más reciente compatible: macos 27 golden gate especificaciones técnicas para imac (24 pulgadas",
+            "Verde"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -4109,13 +4234,13 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/imac/imac-24in-2023-four-ports-colors.png",
         "url_specs": "https://support.apple.com/es-es/117734",
         "colores": [
+            "Naranja",
             "Rosa",
             "Plata",
-            "Naranja",
             "Amarillo",
+            "Morado",
             "Azul",
-            "Verde",
-            "Morado"
+            "Verde"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -4146,9 +4271,9 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/imac/imac-24in-2023-two-ports-colors.png",
         "url_specs": "https://support.apple.com/es-es/117733",
         "colores": [
+            "Rosa",
             "Azul",
             "Verde",
-            "Rosa",
             "Plata"
         ],
         "capacidades": [
@@ -4170,9 +4295,9 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/imac/id-imac-24-2021-2.png",
         "url_specs": "https://support.apple.com/es-es/111895",
         "colores": [
+            "Rosa",
             "Azul",
             "Verde",
-            "Rosa",
             "Plata"
         ],
         "capacidades": [
@@ -5167,8 +5292,8 @@
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
             "Gris espacial",
-            "Aluminio",
-            "Negro"
+            "Negro",
+            "Aluminio"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5188,8 +5313,8 @@
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
             "Gris espacial",
-            "Aluminio",
-            "Negro"
+            "Negro",
+            "Aluminio"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5229,8 +5354,8 @@
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
             "Azul",
-            "Blanco",
-            "Cerámica"
+            "Cerámica",
+            "Blanco"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5304,9 +5429,9 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-11-aluminum-gps.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Plata",
             "Negro azabache",
             "Gris espacial",
+            "Plata",
             "Oro rosa",
             "Aluminio"
         ],
@@ -5327,9 +5452,9 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-11-aluminum-gps-cell.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Plata",
             "Negro azabache",
             "Gris espacial",
+            "Plata",
             "Oro rosa",
             "Aluminio"
         ],
@@ -5388,8 +5513,8 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-se-3.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Blanco estrella",
             "Medianoche",
+            "Blanco estrella",
             "Aluminio"
         ],
         "capacidades": [
@@ -5409,8 +5534,8 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-se-3.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Blanco estrella",
             "Medianoche",
+            "Blanco estrella",
             "Aluminio"
         ],
         "capacidades": [
@@ -5580,12 +5705,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-9-gps.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Cerámica",
+            "Blanco estrella",
             "Plata",
             "Rosa",
-            "Blanco estrella",
             "Medianoche",
-            "Aluminio"
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5602,13 +5727,13 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-9-gps-cellular.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Cerámica",
+            "Blanco estrella",
             "Plata",
             "Rosa",
             "Rojo",
-            "Blanco estrella",
             "Medianoche",
-            "Aluminio"
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5627,12 +5752,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-9-stainless-gps-cellular.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
+            "Acero inoxidable",
             "Plata",
             "Rojo",
+            "Oro",
             "Grafito",
-            "Acero inoxidable"
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5651,11 +5776,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-9-hermes.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Cerámica",
+            "Negro espacial",
+            "Acero inoxidable",
             "Plata",
             "Rojo",
-            "Negro espacial",
-            "Acero inoxidable"
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5692,11 +5817,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/fall-2022-watch-series8-aluminum-gps.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Cerámica",
             "Blanco estrella",
             "Medianoche",
-            "Verde",
-            "Aluminio"
+            "Aluminio",
+            "Cerámica",
+            "Verde"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5713,11 +5838,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/fall-2022-watch-series8-aluminum-gps-cellular.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Cerámica",
-            "Rojo",
             "Blanco estrella",
             "Medianoche",
-            "Aluminio"
+            "Rojo",
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5738,12 +5863,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/fall-2022-watch-series8-stainless-gps-cellular.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
+            "Acero inoxidable",
             "Plata",
             "Rojo",
+            "Oro",
             "Grafito",
-            "Acero inoxidable"
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5764,11 +5889,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/fall-2022-watch-series-8-hermes.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Cerámica",
+            "Negro espacial",
+            "Acero inoxidable",
             "Plata",
             "Rojo",
-            "Negro espacial",
-            "Acero inoxidable"
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5789,10 +5914,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/fall-2022-watch-series8-se-gps.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Blanco estrella",
-            "Plata",
             "Medianoche",
-            "Aluminio"
+            "Blanco estrella",
+            "Aluminio",
+            "Plata"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5809,10 +5934,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/fall-2022-watch-series8-se-gps-cellular.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Plata",
-            "Rojo",
             "Blanco estrella",
+            "Plata",
             "Medianoche",
+            "Rojo",
             "Aluminio"
         ],
         "capacidades": [
@@ -5834,12 +5959,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-aluminum-gps.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Cerámica",
             "Blanco estrella",
             "Medianoche",
+            "Aluminio",
             "Azul",
-            "Verde",
-            "Aluminio"
+            "Cerámica",
+            "Verde"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5876,13 +6001,13 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-aluminum-gps-cellular.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Cerámica",
-            "Rojo",
             "Blanco estrella",
             "Medianoche",
+            "Rojo",
+            "Aluminio",
             "Azul",
-            "Verde",
-            "Aluminio"
+            "Cerámica",
+            "Verde"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5901,11 +6026,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series5-apple-watch-nike-gps-cellular.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Cerámica",
-            "Plata",
             "Gris espacial",
+            "Plata",
             "Rojo",
-            "Aluminio"
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5924,12 +6049,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-stainless-gps-cellular.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
+            "Acero inoxidable",
             "Plata",
             "Rojo",
+            "Oro",
             "Grafito",
-            "Acero inoxidable"
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -5988,13 +6113,13 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series6-aluminum-gps-colors.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Plata",
             "Gris espacial",
+            "Plata",
             "Rojo",
+            "Oro",
+            "Aluminio",
             "Azul",
-            "Aluminio"
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6011,13 +6136,13 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series6-aluminum-gps-cellular-colors.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Plata",
             "Gris espacial",
+            "Plata",
             "Rojo",
+            "Oro",
+            "Aluminio",
             "Azul",
-            "Aluminio"
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6036,12 +6161,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series6-stainless-gps-cellular-colors.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
+            "Acero inoxidable",
             "Plata",
             "Rojo",
+            "Oro",
             "Grafito",
-            "Acero inoxidable"
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6060,11 +6185,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series6-000-aluminum-gps-colors.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Plata",
             "Gris espacial",
-            "Aluminio"
+            "Plata",
+            "Oro",
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6081,12 +6206,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series6-000-aluminum-gps-cellular-colors.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Plata",
             "Gris espacial",
+            "Plata",
             "Rojo",
-            "Aluminio"
+            "Oro",
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6105,11 +6230,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series5-apple-watch-aluminum-gps.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Plata",
             "Gris espacial",
-            "Aluminio"
+            "Plata",
+            "Oro",
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6126,12 +6251,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series5-apple-watch-aluminum-gps-cellular.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Plata",
             "Gris espacial",
+            "Plata",
             "Rojo",
-            "Aluminio"
+            "Oro",
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6150,11 +6275,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series5-apple-watch-cellular-gps-stainless.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Rojo",
             "Negro espacial",
-            "Acero inoxidable"
+            "Acero inoxidable",
+            "Oro",
+            "Rojo",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6192,11 +6317,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series4-apple-watch-aluminum-gps.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Plata",
             "Gris espacial",
-            "Aluminio"
+            "Plata",
+            "Oro",
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6232,12 +6357,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series4-apple-watch-aluminum-gps-cellular.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Plata",
             "Gris espacial",
+            "Plata",
             "Rojo",
-            "Aluminio"
+            "Oro",
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6280,11 +6405,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series4-apple-watch-stainless-gps-cellular.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Rojo",
             "Negro espacial",
-            "Acero inoxidable"
+            "Acero inoxidable",
+            "Oro",
+            "Rojo",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6303,8 +6428,8 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series3-apple-watch-gps-aluminum.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
             "Gris espacial",
+            "Oro",
             "Aluminio",
             "Plata"
         ],
@@ -6323,11 +6448,11 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series3-apple-watch-cellular-gps-aluminum.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Plata",
             "Gris espacial",
-            "Aluminio"
+            "Plata",
+            "Oro",
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6348,9 +6473,9 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series3-apple-watch-cellular-gps-stainless.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Acero inoxidable",
+            "Negro espacial",
             "Cerámica",
-            "Negro espacial"
+            "Acero inoxidable"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6392,12 +6517,12 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/watch-series2-aluminum.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Cerámica",
-            "Plata",
             "Gris espacial",
+            "Plata",
             "Oro rosa",
-            "Aluminio"
+            "Oro",
+            "Aluminio",
+            "Cerámica"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6434,9 +6559,9 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/watch-series2-stainless.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Acero inoxidable",
+            "Negro espacial",
             "Cerámica",
-            "Negro espacial"
+            "Acero inoxidable"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6487,10 +6612,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/watch-series1-aluminum.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Plata",
             "Gris espacial",
+            "Plata",
             "Oro rosa",
+            "Oro",
             "Aluminio"
         ],
         "capacidades": [
@@ -6508,9 +6633,9 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/1st-gen-apple-watch-stainless.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Acero inoxidable",
+            "Negro espacial",
             "Cerámica",
-            "Negro espacial"
+            "Acero inoxidable"
         ],
         "capacidades": [
             "Consultar Especificaciones"
@@ -6527,10 +6652,10 @@
         "imagen": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-sport-1st-gen.png",
         "url_specs": "https://support.apple.com/es-es/108056",
         "colores": [
-            "Oro",
-            "Plata",
             "Gris espacial",
+            "Plata",
             "Oro rosa",
+            "Oro",
             "Aluminio"
         ],
         "capacidades": [
